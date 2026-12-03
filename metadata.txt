@@ -1,0 +1,18 @@
+[general]
+name=Helmert Converter
+qgisMinimumVersion=3.0
+description=Conversion de coordonnées par transformation de Helmert 2D entre systèmes Lambert et Local (cadastre marocain). Gestion centralisée des paramètres de transformation par zone.
+version=1.0.0
+author=ELFADILY GEOCONSEIL
+email=contact@elfadily-geoconseil.ma
+about=Plugin de conversion de coordonnées XY par transformation de Helmert 2D (4 paramètres) entre le système Lambert et les systèmes locaux cadastraux. Zones supportées : Akhfenir, Daoura, Laayoune, Marsa, Playa/Foum El Oued, Boujdour, Smara, Tarfaya. Fonctionnalités : conversion de coordonnées, conversion de couches vecteur, gestion (activation/suppression) des jeux de paramètres.
+tracker=https://github.com/elfadily/helmert-converter/issues
+repository=https://github.com/elfadily/helmert-converter
+homepage=https://github.com/elfadily/helmert-converter
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+tags=helmert, coordinates, transformation, lambert, cadastre, maroc, conversion
+changelog=
+    1.0.0 - Version initiale. 16 jeux de paramètres Helmert 2D chargés depuis les fichiers Excel.

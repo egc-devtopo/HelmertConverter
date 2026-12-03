@@ -1,0 +1,1097 @@
+{
+  "conversions": [
+    {
+      "id": "akhfenir_lambert_local_1",
+      "zone": "Akhfenir",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Akhfenir - Lambert → Local",
+      "version": "v1",
+      "a": 0.004241096641874752,
+      "b": 0.9999856826367908,
+      "Gx_src": 406162.8023999999,
+      "Gy_src": 533987.1294000001,
+      "Gx_dst": 406422.0399999999,
+      "Gy_dst": 533984.0074,
+      "emq_cm": 11.9521,
+      "n_points": 5,
+      "scale_factor": 0.9999978929062537,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Akhfenir-Lambert vers Local .xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "LAAY340",
+          "x_local": 409108.39,
+          "y_local": 533697.287,
+          "X_lambert": 408847.91,
+          "Y_lambert": 533689.05,
+          "residual_cm": 3.230461559196183
+        },
+        {
+          "name": "LAAY1004CA",
+          "x_local": 404360.76,
+          "y_local": 534889.96,
+          "X_lambert": 404105.47,
+          "Y_lambert": 534901.88,
+          "residual_cm": 10.246428001207764
+        },
+        {
+          "name": "LAAY100CA",
+          "x_local": 406577.48,
+          "y_local": 536279.84,
+          "X_lambert": 406327.86,
+          "Y_lambert": 536282.17,
+          "residual_cm": 15.386031449156862
+        },
+        {
+          "name": "B5(T16920/17)",
+          "x_local": 405946.44,
+          "y_local": 530739.72,
+          "X_lambert": 405673.413,
+          "Y_lambert": 530744.816,
+          "residual_cm": 9.681211445467842
+        },
+        {
+          "name": "B407(T3786/17)",
+          "x_local": 406117.13,
+          "y_local": 534313.23,
+          "X_lambert": 405859.359,
+          "Y_lambert": 534317.731,
+          "residual_cm": 11.204130739474305
+        }
+      ]
+    },
+    {
+      "id": "daoura_local_lambert_1",
+      "zone": "Daoura",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Daoura - Local → Lambert",
+      "version": "v1",
+      "a": -2.531418537845547e-05,
+      "b": 1.0000057879490418,
+      "Gx_src": 449567.1683333333,
+      "Gy_src": 573479.4533333333,
+      "Gx_dst": 449548.1966666667,
+      "Gy_dst": 573432.8216666667,
+      "emq_cm": 1.3285,
+      "n_points": 6,
+      "scale_factor": 1.0000061836509606,
+      "rotation_gon": null,
+      "source_file": "HELMERT Daoura-Local vers Lambert.xlsx",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "Daw1CA",
+          "x_local": 450805.77,
+          "y_local": 572500.38,
+          "X_lambert": 450786.82,
+          "Y_lambert": 572453.76,
+          "residual_cm": 1.738956674823263
+        },
+        {
+          "name": "Daw2CA",
+          "x_local": 452069.96,
+          "y_local": 574096.91,
+          "X_lambert": 452050.98,
+          "Y_lambert": 574050.36,
+          "residual_cm": 1.6396711069690462
+        },
+        {
+          "name": "Daw3CA",
+          "x_local": 449260.64,
+          "y_local": 574300.76,
+          "X_lambert": 449241.66,
+          "Y_lambert": 574254.13,
+          "residual_cm": 1.4978957468977925
+        },
+        {
+          "name": "HK136",
+          "x_local": 449459.96,
+          "y_local": 573921.04,
+          "X_lambert": 449440.98,
+          "Y_lambert": 573874.41,
+          "residual_cm": 0.3916600289904657
+        },
+        {
+          "name": "Laayoun309",
+          "x_local": 448456.67,
+          "y_local": 574133.16,
+          "X_lambert": 448437.68,
+          "Y_lambert": 574086.5,
+          "residual_cm": 0.6131479763889417
+        },
+        {
+          "name": "RBM86(717)",
+          "x_local": 447350.01,
+          "y_local": 571924.47,
+          "X_lambert": 447331.06,
+          "Y_lambert": 571877.77,
+          "residual_cm": 0.5826153413844335
+        }
+      ]
+    },
+    {
+      "id": "laayoune_lambert_local_1",
+      "zone": "Laayoune",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Laayoune - Lambert → Local",
+      "version": "v1",
+      "a": 0.008474219210953596,
+      "b": 0.999531470857231,
+      "Gx_src": 15561.44,
+      "Gy_src": 9417.323333333334,
+      "Gx_dst": 429820.0,
+      "Gy_dst": 539339.3333333334,
+      "emq_cm": 138.5839,
+      "n_points": 3,
+      "scale_factor": 0.9996627517962415,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Laayoune-Lambert vers Local.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "B29",
+          "x_local": 431755.0,
+          "y_local": 535038.0,
+          "X_lambert": 17458.75,
+          "Y_lambert": 5100.97,
+          "residual_cm": 71.93760949185545
+        },
+        {
+          "name": "H2",
+          "x_local": 428126.0,
+          "y_local": 539567.0,
+          "X_lambert": 13871.51,
+          "Y_lambert": 9659.93,
+          "residual_cm": 151.40674762378043
+        },
+        {
+          "name": "B6",
+          "x_local": 429579.0,
+          "y_local": 543413.0,
+          "X_lambert": 15354.06,
+          "Y_lambert": 13491.07,
+          "residual_cm": 101.5478343670751
+        }
+      ]
+    },
+    {
+      "id": "laayoune_local_lambert_1",
+      "zone": "Laayoune",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Laayoune - Local → Lambert",
+      "version": "v1",
+      "a": -0.008481555200884302,
+      "b": 1.0003967485451335,
+      "Gx_src": 15561.44,
+      "Gy_src": 9417.323333333334,
+      "Gx_dst": 429820.0,
+      "Gy_dst": 539339.3333333334,
+      "emq_cm": 138.6439,
+      "n_points": 3,
+      "scale_factor": 1.0003373619784797,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Laayoune-Local vers Lambert.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "B29",
+          "x_local": 17458.75,
+          "y_local": 5100.97,
+          "X_lambert": 431755.0,
+          "Y_lambert": 535038.0,
+          "residual_cm": 71.94163905190126
+        },
+        {
+          "name": "H2",
+          "x_local": 13871.51,
+          "y_local": 9659.93,
+          "X_lambert": 428126.0,
+          "Y_lambert": 539567.0,
+          "residual_cm": 151.4850841304442
+        },
+        {
+          "name": "B6",
+          "x_local": 15354.06,
+          "y_local": 13491.07,
+          "X_lambert": 429579.0,
+          "Y_lambert": 543413.0,
+          "residual_cm": 101.59186559668181
+        }
+      ]
+    },
+    {
+      "id": "boujdour_local_lambert",
+      "zone": "Boujdour",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Boujdour - Local → Lambert",
+      "version": "v1",
+      "a": -0.451430925587737,
+      "b": 0.892164761383832,
+      "Gx_src": 293199.3333333333,
+      "Gy_src": 434833.0933333333,
+      "Gx_dst": 292906.20333333337,
+      "Gy_dst": 434697.5633333333,
+      "emq_cm": 51.3797,
+      "n_points": 3,
+      "scale_factor": 0.9998739131,
+      "rotation_gon": 29.821315,
+      "source_file": "HELMERT Boujdour-Local vers Boujdour.xls",
+      "formula_form": "form2",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [  
+        {
+          "name": "P1",
+           "local_x": 291962.40,
+          "local_y": 433182.93,
+          "lambert_x": 292547.86,
+          "lambert_y": 432666.64,
+          "residual_cm": 31.5
+        },
+        {
+          "name": "P2",
+          "local_x": 295494.41,
+          "local_y": 435143.27,
+          "lambert_x": 294813.45,
+          "lambert_y": 436010.20,
+          "residual_cm": 58.7
+        },
+        {
+          "name": "P3",
+          "local_x": 292141.19,
+          "local_y": 436173.08,
+          "lambert_x": 291357.30,
+          "lambert_y": 435415.85,
+          "residual_cm": 53.8
+        }
+      ]
+    },
+    
+    {
+      "id": "boujdour_lambert_local",
+      "zone": "Boujdour",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Boujdour - Lambert → Local",
+      "version": "v1",
+      "a": -0.4515447671795988,
+      "b": 0.8923897469815878,
+      "Gx_src": 292906.20333333337,
+      "Gy_src": 434697.5633333333,
+      "Gx_dst": 293199.3333333333,
+      "Gy_dst": 434833.0933333333,
+      "emq_cm": 51.3797,
+      "n_points": 3,
+      "scale_factor": 1.000126102833,
+      "rotation_gon": -29.821315,
+      "source_file": "HELMERT Boujdour-Local vers Boujdour.xls",
+      "enabled": true,
+      "notes": "Inverse exacte de boujdour_local_lambert",
+      "calibration_points": [
+        { "name": "P1", "lambert_x": 290988.94, "lambert_y": 434816.12, "local_x": 291541.920, "local_y": 435804.62 },
+        { "name": "P2", "lambert_x": 290990.73, "lambert_y": 434816.94, "local_x": 291543.89, "local_y": 435804.55 },
+        { "name": "P3", "lambert_x": 290992.63, "lambert_y": 434817.87, "local_x": 291545.99, "local_y": 435804.52 }
+      ]
+    },
+    
+
+    {
+      "id": "marsa_lambert_local_1",
+      "zone": "Marsa",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Marsa - Lambert → Local (v2)",
+      "version": "v2",
+      "a": 0.004241096641874752,
+      "b": 0.9999856826367908,
+      "Gx_src": 406162.8023999999,
+      "Gy_src": 533987.1294000001,
+      "Gx_dst": 406422.0399999999,
+      "Gy_dst": 533984.0074,
+      "emq_cm": 11.9521,
+      "n_points": 5,
+      "scale_factor": 0.9999978929062537,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Marsa-Lambert vers Local 2.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "LAAY340",
+          "x_local": 409108.39,
+          "y_local": 533697.287,
+          "X_lambert": 408847.91,
+          "Y_lambert": 533689.05,
+          "residual_cm": 3.230461559196183
+        },
+        {
+          "name": "LAAY1004CA",
+          "x_local": 404360.76,
+          "y_local": 534889.96,
+          "X_lambert": 404105.47,
+          "Y_lambert": 534901.88,
+          "residual_cm": 10.246428001207764
+        },
+        {
+          "name": "LAAY100CA",
+          "x_local": 406577.48,
+          "y_local": 536279.84,
+          "X_lambert": 406327.86,
+          "Y_lambert": 536282.17,
+          "residual_cm": 15.386031449156862
+        },
+        {
+          "name": "B5(T16920/17)",
+          "x_local": 405946.44,
+          "y_local": 530739.72,
+          "X_lambert": 405673.413,
+          "Y_lambert": 530744.816,
+          "residual_cm": 9.681211445467842
+        },
+        {
+          "name": "B407(T3786/17)",
+          "x_local": 406117.13,
+          "y_local": 534313.23,
+          "X_lambert": 405859.359,
+          "Y_lambert": 534317.731,
+          "residual_cm": 11.204130739474305
+        }
+      ]
+    },
+    {
+      "id": "marsa_lambert_local_2",
+      "zone": "Marsa",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Marsa - Lambert → Local",
+      "version": "v1",
+      "a": 0.004241096641874752,
+      "b": 0.9999856826367908,
+      "Gx_src": 406162.8023999999,
+      "Gy_src": 533987.1294000001,
+      "Gx_dst": 406422.0399999999,
+      "Gy_dst": 533984.0074,
+      "emq_cm": 11.9521,
+      "n_points": 5,
+      "scale_factor": 0.9999978929062537,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Marsa-Lambert vers Local.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "LAAY340",
+          "x_local": 409108.39,
+          "y_local": 533697.287,
+          "X_lambert": 408847.91,
+          "Y_lambert": 533689.05,
+          "residual_cm": 3.230461559196183
+        },
+        {
+          "name": "LAAY1004CA",
+          "x_local": 404360.76,
+          "y_local": 534889.96,
+          "X_lambert": 404105.47,
+          "Y_lambert": 534901.88,
+          "residual_cm": 10.246428001207764
+        },
+        {
+          "name": "LAAY100CA",
+          "x_local": 406577.48,
+          "y_local": 536279.84,
+          "X_lambert": 406327.86,
+          "Y_lambert": 536282.17,
+          "residual_cm": 15.386031449156862
+        },
+        {
+          "name": "B5(T16920/17)",
+          "x_local": 405946.44,
+          "y_local": 530739.72,
+          "X_lambert": 405673.413,
+          "Y_lambert": 530744.816,
+          "residual_cm": 9.681211445467842
+        },
+        {
+          "name": "B407(T3786/17)",
+          "x_local": 406117.13,
+          "y_local": 534313.23,
+          "X_lambert": 405859.359,
+          "Y_lambert": 534317.731,
+          "residual_cm": 11.204130739474305
+        }
+      ]
+    },
+    {
+      "id": "playa_et_foum_el_oued_lambert_local_1",
+      "zone": "Playa et Foum El Oued",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Playa et Foum El Oued - Lambert → Local",
+      "version": "v1",
+      "a": -0.004332700882100906,
+      "b": 0.9996506796826955,
+      "Gx_src": 409266.31,
+      "Gy_src": 537683.2466666666,
+      "Gx_dst": 409014.3333333333,
+      "Gy_dst": 537674.3333333334,
+      "emq_cm": 339.6858,
+      "n_points": 3,
+      "scale_factor": 0.9995483440320292,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Playa et Foum El Oued-Lambert vers Local.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "131.0",
+          "x_local": 414673.0,
+          "y_local": 544704.0,
+          "X_lambert": 414891.96,
+          "Y_lambert": 544734.15,
+          "residual_cm": 100.9968531287405
+        },
+        {
+          "name": "B72",
+          "x_local": 406941.0,
+          "y_local": 536100.0,
+          "X_lambert": 407201.81,
+          "Y_lambert": 536104.02,
+          "residual_cm": 376.68823812719387
+        },
+        {
+          "name": "L",
+          "x_local": 405429.0,
+          "y_local": 532219.0,
+          "X_lambert": 405705.16,
+          "Y_lambert": 532211.57,
+          "residual_cm": 280.4967846677628
+        }
+      ]
+    },
+    {
+      "id": "playa_et_foum_el_oued_local_lambert_1",
+      "zone": "Playa et Foum El Oued",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Playa et Foum El Oued - Local → Lambert",
+      "version": "v1",
+      "a": 0.004335647257563404,
+      "b": 1.000330474183593,
+      "Gx_src": 409266.31,
+      "Gy_src": 537683.2466666666,
+      "Gx_dst": 409014.3333333333,
+      "Gy_dst": 537674.3333333334,
+      "emq_cm": 339.8012,
+      "n_points": 3,
+      "scale_factor": 1.0004518600532606,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Playa et Foum El Oued-Local vers Lambert.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "131.0",
+          "x_local": 414891.96,
+          "y_local": 544734.15,
+          "X_lambert": 414673.0,
+          "Y_lambert": 544704.0,
+          "residual_cm": 101.19019437287025
+        },
+        {
+          "name": "B72",
+          "x_local": 407201.81,
+          "y_local": 536104.02,
+          "X_lambert": 406941.0,
+          "Y_lambert": 536100.0,
+          "residual_cm": 376.8549986495423
+        },
+        {
+          "name": "L",
+          "x_local": 405705.16,
+          "y_local": 532211.57,
+          "X_lambert": 405429.0,
+          "Y_lambert": 532219.0,
+          "residual_cm": 280.4828457657853
+        }
+      ]
+    },
+    {
+      "id": "smara_lambert_local_1",
+      "zone": "Smara",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Smara - Lambert → Local (v2)",
+      "version": "v2",
+      "a": 0.12529981781650712,
+      "b": 0.9923600023033249,
+      "Gx_src": 576105.9728571428,
+      "Gy_src": 486313.5282857143,
+      "Gx_dst": 576246.5885714286,
+      "Gy_dst": 486280.83714285714,
+      "emq_cm": 15.7228,
+      "n_points": 7,
+      "scale_factor": 1.000181439953626,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Smara-Lambert vers Local 2.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "ab",
+          "x_local": 576026.23,
+          "y_local": 485166.35,
+          "X_lambert": 575747.553,
+          "Y_lambert": 485235.269,
+          "residual_cm": 14.29015328084311
+        },
+        {
+          "name": "70.0",
+          "x_local": 573923.84,
+          "y_local": 485212.92,
+          "X_lambert": 573667.193,
+          "Y_lambert": 485544.752,
+          "residual_cm": 6.660474881115471
+        },
+        {
+          "name": "79.0",
+          "x_local": 575960.67,
+          "y_local": 485881.01,
+          "X_lambert": 575771.945,
+          "Y_lambert": 485952.592,
+          "residual_cm": 19.572386647918762
+        },
+        {
+          "name": "83.0",
+          "x_local": 577174.49,
+          "y_local": 486766.66,
+          "X_lambert": 577087.85,
+          "Y_lambert": 486679.32,
+          "residual_cm": 19.872230352404802
+        },
+        {
+          "name": "80.0",
+          "x_local": 577025.92,
+          "y_local": 486009.61,
+          "X_lambert": 576845.468,
+          "Y_lambert": 485946.745,
+          "residual_cm": 10.480187718122606
+        },
+        {
+          "name": "82.0",
+          "x_local": 576183.83,
+          "y_local": 487232.73,
+          "X_lambert": 576163.07,
+          "Y_lambert": 487265.95,
+          "residual_cm": 12.144693665932222
+        },
+        {
+          "name": "85.0",
+          "x_local": 577431.14,
+          "y_local": 487696.58,
+          "X_lambert": 577458.731,
+          "Y_lambert": 487570.07,
+          "residual_cm": 14.119060831984164
+        }
+      ]
+    },
+    {
+      "id": "smara_lambert_local_2",
+      "zone": "Smara",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Smara - Lambert → Local",
+      "version": "v1",
+      "a": 0.12529981781650712,
+      "b": 0.9923600023033249,
+      "Gx_src": 576105.9728571428,
+      "Gy_src": 486313.5282857143,
+      "Gx_dst": 576246.5885714286,
+      "Gy_dst": 486280.83714285714,
+      "emq_cm": 15.7228,
+      "n_points": 7,
+      "scale_factor": 1.000181439953626,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Smara-Lambert vers Local.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "ab",
+          "x_local": 576026.23,
+          "y_local": 485166.35,
+          "X_lambert": 575747.553,
+          "Y_lambert": 485235.269,
+          "residual_cm": 14.29015328084311
+        },
+        {
+          "name": "70.0",
+          "x_local": 573923.84,
+          "y_local": 485212.92,
+          "X_lambert": 573667.193,
+          "Y_lambert": 485544.752,
+          "residual_cm": 6.660474881115471
+        },
+        {
+          "name": "79.0",
+          "x_local": 575960.67,
+          "y_local": 485881.01,
+          "X_lambert": 575771.945,
+          "Y_lambert": 485952.592,
+          "residual_cm": 19.572386647918762
+        },
+        {
+          "name": "83.0",
+          "x_local": 577174.49,
+          "y_local": 486766.66,
+          "X_lambert": 577087.85,
+          "Y_lambert": 486679.32,
+          "residual_cm": 19.872230352404802
+        },
+        {
+          "name": "80.0",
+          "x_local": 577025.92,
+          "y_local": 486009.61,
+          "X_lambert": 576845.468,
+          "Y_lambert": 485946.745,
+          "residual_cm": 10.480187718122606
+        },
+        {
+          "name": "82.0",
+          "x_local": 576183.83,
+          "y_local": 487232.73,
+          "X_lambert": 576163.07,
+          "Y_lambert": 487265.95,
+          "residual_cm": 12.144693665932222
+        },
+        {
+          "name": "85.0",
+          "x_local": 577431.14,
+          "y_local": 487696.58,
+          "X_lambert": 577458.731,
+          "Y_lambert": 487570.07,
+          "residual_cm": 14.119060831984164
+        }
+      ]
+    },
+    {
+      "id": "smara_local_lambert_1",
+      "zone": "Smara",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Smara - Local → Lambert (v2)",
+      "version": "v2",
+      "a": -0.1252398994180927,
+      "b": 0.9918854555479923,
+      "Gx_src": 576105.9728571428,
+      "Gy_src": 486313.5282857143,
+      "Gx_dst": 576246.5885714286,
+      "Gy_dst": 486280.83714285714,
+      "emq_cm": 15.719,
+      "n_points": 7,
+      "scale_factor": 0.9998185929608587,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Smara-Local vers Lambert 2.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "ab",
+          "x_local": 575747.553,
+          "y_local": 485235.269,
+          "X_lambert": 576026.23,
+          "Y_lambert": 485166.35,
+          "residual_cm": 14.287281991206884
+        },
+        {
+          "name": "70.0",
+          "x_local": 573667.193,
+          "y_local": 485544.752,
+          "X_lambert": 573923.84,
+          "Y_lambert": 485212.92,
+          "residual_cm": 6.659436816959282
+        },
+        {
+          "name": "79.0",
+          "x_local": 575771.945,
+          "y_local": 485952.592,
+          "X_lambert": 575960.67,
+          "Y_lambert": 485881.01,
+          "residual_cm": 19.567377910286293
+        },
+        {
+          "name": "83.0",
+          "x_local": 577087.85,
+          "y_local": 486679.32,
+          "X_lambert": 577174.49,
+          "Y_lambert": 486766.66,
+          "residual_cm": 19.866592181914996
+        },
+        {
+          "name": "80.0",
+          "x_local": 576845.468,
+          "y_local": 485946.745,
+          "X_lambert": 577025.92,
+          "Y_lambert": 486009.61,
+          "residual_cm": 10.477004412439657
+        },
+        {
+          "name": "82.0",
+          "x_local": 576163.07,
+          "y_local": 487265.95,
+          "X_lambert": 576183.83,
+          "Y_lambert": 487232.73,
+          "residual_cm": 12.14224978234413
+        },
+        {
+          "name": "85.0",
+          "x_local": 577458.731,
+          "y_local": 487570.07,
+          "X_lambert": 577431.14,
+          "Y_lambert": 487696.58,
+          "residual_cm": 14.116679542226624
+        }
+      ]
+    },
+    {
+      "id": "smara_local_lambert_2",
+      "zone": "Smara",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Smara - Local → Lambert",
+      "version": "v1",
+      "a": -0.1252398994180927,
+      "b": 0.9918854555479923,
+      "Gx_src": 576105.9728571428,
+      "Gy_src": 486313.5282857143,
+      "Gx_dst": 576246.5885714286,
+      "Gy_dst": 486280.83714285714,
+      "emq_cm": 15.719,
+      "n_points": 7,
+      "scale_factor": 0.9998185929608587,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Smara-Local vers Lambert.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "ab",
+          "x_local": 575747.553,
+          "y_local": 485235.269,
+          "X_lambert": 576026.23,
+          "Y_lambert": 485166.35,
+          "residual_cm": 14.287281991206884
+        },
+        {
+          "name": "70.0",
+          "x_local": 573667.193,
+          "y_local": 485544.752,
+          "X_lambert": 573923.84,
+          "Y_lambert": 485212.92,
+          "residual_cm": 6.659436816959282
+        },
+        {
+          "name": "79.0",
+          "x_local": 575771.945,
+          "y_local": 485952.592,
+          "X_lambert": 575960.67,
+          "Y_lambert": 485881.01,
+          "residual_cm": 19.567377910286293
+        },
+        {
+          "name": "83.0",
+          "x_local": 577087.85,
+          "y_local": 486679.32,
+          "X_lambert": 577174.49,
+          "Y_lambert": 486766.66,
+          "residual_cm": 19.866592181914996
+        },
+        {
+          "name": "80.0",
+          "x_local": 576845.468,
+          "y_local": 485946.745,
+          "X_lambert": 577025.92,
+          "Y_lambert": 486009.61,
+          "residual_cm": 10.477004412439657
+        },
+        {
+          "name": "82.0",
+          "x_local": 576163.07,
+          "y_local": 487265.95,
+          "X_lambert": 576183.83,
+          "Y_lambert": 487232.73,
+          "residual_cm": 12.14224978234413
+        },
+        {
+          "name": "85.0",
+          "x_local": 577458.731,
+          "y_local": 487570.07,
+          "X_lambert": 577431.14,
+          "Y_lambert": 487696.58,
+          "residual_cm": 14.116679542226624
+        }
+      ]
+    },
+    {
+      "id": "tarfaya_cadastre_gps_1",
+      "zone": "Tarfaya",
+      "source_system": "Cadastre",
+      "target_system": "GPS",
+      "label": "Tarfaya - Cadastre → GPS",
+      "version": "v1",
+      "a": -0.0019002686433618602,
+      "b": 1.0038655917575536,
+      "Gx_src": 467442.89666666667,
+      "Gy_src": 627025.0366666666,
+      "Gx_dst": 467156.3333333333,
+      "Gy_dst": 626944.6666666666,
+      "emq_cm": 1107.8851,
+      "n_points": 3,
+      "scale_factor": 1.0214943174867472,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Tarfaya-Cadastre vers GPS.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "B6",
+          "x_local": 467201.61,
+          "y_local": 626910.07,
+          "X_lambert": 466915.0,
+          "Y_lambert": 626817.0,
+          "residual_cm": 1181.5950010986162
+        },
+        {
+          "name": "B11",
+          "x_local": 467006.9,
+          "y_local": 627119.12,
+          "X_lambert": 466720.0,
+          "Y_lambert": 627048.0,
+          "residual_cm": 983.4177605705722
+        },
+        {
+          "name": "B4",
+          "x_local": 468120.18,
+          "y_local": 627045.92,
+          "X_lambert": 467834.0,
+          "Y_lambert": 626969.0,
+          "residual_cm": 302.55860089337824
+        }
+      ]
+    },
+    {
+      "id": "tarfaya_gps_cadastre_1",
+      "zone": "Tarfaya",
+      "source_system": "GPS",
+      "target_system": "Cadastre",
+      "label": "Tarfaya - GPS → Cadastre",
+      "version": "v1",
+      "a": 0.001885025889586343,
+      "b": 0.995813216588218,
+      "Gx_src": 467442.89666666667,
+      "Gy_src": 627025.0366666666,
+      "Gx_dst": 467156.3333333333,
+      "Gy_dst": 626944.6666666666,
+      "emq_cm": 1103.4328,
+      "n_points": 3,
+      "scale_factor": 0.9789579666584625,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Tarfaya-GPS vers Cadastre.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "B6",
+          "x_local": 466915.0,
+          "y_local": 626817.0,
+          "X_lambert": 467201.61,
+          "Y_lambert": 626910.07,
+          "residual_cm": 1173.2870665843056
+        },
+        {
+          "name": "B11",
+          "x_local": 466720.0,
+          "y_local": 627048.0,
+          "X_lambert": 467006.9,
+          "Y_lambert": 627119.12,
+          "residual_cm": 978.6013937724981
+        },
+        {
+          "name": "B4",
+          "x_local": 467834.0,
+          "y_local": 626969.0,
+          "X_lambert": 468120.18,
+          "Y_lambert": 627045.92,
+          "residual_cm": 317.59205150017993
+        }
+      ]
+    },
+    {
+      "id": "tarfaya_lambert_local_1",
+      "zone": "Tarfaya",
+      "source_system": "Lambert",
+      "target_system": "Local",
+      "label": "Tarfaya - Lambert → Local (v2)",
+      "version": "v2",
+      "a": 0.004241096641874752,
+      "b": 0.9999856826367908,
+      "Gx_src": 406162.8023999999,
+      "Gy_src": 533987.1294000001,
+      "Gx_dst": 406422.0399999999,
+      "Gy_dst": 533984.0074,
+      "emq_cm": 11.9521,
+      "n_points": 5,
+      "scale_factor": 0.9999978929062537,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Tarfaya-Lambert vers Local 2.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "LAAY340",
+          "x_local": 409108.39,
+          "y_local": 533697.287,
+          "X_lambert": 408847.91,
+          "Y_lambert": 533689.05,
+          "residual_cm": 3.230461559196183
+        },
+        {
+          "name": "LAAY1004CA",
+          "x_local": 404360.76,
+          "y_local": 534889.96,
+          "X_lambert": 404105.47,
+          "Y_lambert": 534901.88,
+          "residual_cm": 10.246428001207764
+        },
+        {
+          "name": "LAAY100CA",
+          "x_local": 406577.48,
+          "y_local": 536279.84,
+          "X_lambert": 406327.86,
+          "Y_lambert": 536282.17,
+          "residual_cm": 15.386031449156862
+        },
+        {
+          "name": "B5(T16920/17)",
+          "x_local": 405946.44,
+          "y_local": 530739.72,
+          "X_lambert": 405673.413,
+          "Y_lambert": 530744.816,
+          "residual_cm": 9.681211445467842
+        },
+        {
+          "name": "B407(T3786/17)",
+          "x_local": 406117.13,
+          "y_local": 534313.23,
+          "X_lambert": 405859.359,
+          "Y_lambert": 534317.731,
+          "residual_cm": 11.204130739474305
+        }
+      ]
+    },
+    {
+      "id": "tarfaya_local_lambert_1",
+      "zone": "Tarfaya",
+      "source_system": "Local",
+      "target_system": "Lambert",
+      "label": "Tarfaya - Local → Lambert",
+      "version": "v1",
+      "a": 0.0054420563371953,
+      "b": 1.0001187031981817,
+      "Gx_src": 459718.58877777786,
+      "Gy_src": 625223.6246666667,
+      "Gx_dst": 459429.121111111,
+      "Gy_dst": 625191.7366666668,
+      "emq_cm": 6.5858,
+      "n_points": 9,
+      "scale_factor": 1.0001256723050254,
+      "rotation_gon": 29.0,
+      "source_file": "HELMERT Tarfaya-Local vers Lambert.xls",
+      "enabled": true,
+      "notes": "",
+      "calibration_points": [
+        {
+          "name": "P20",
+          "x_local": 459247.0,
+          "y_local": 624246.34,
+          "X_lambert": 458952.08,
+          "Y_lambert": 624216.95,
+          "residual_cm": 9.130228286706377
+        },
+        {
+          "name": "TARFAYA1",
+          "x_local": 459349.578,
+          "y_local": 625647.078,
+          "X_lambert": 459062.3,
+          "Y_lambert": 625617.19,
+          "residual_cm": 9.194982782499004
+        },
+        {
+          "name": "TARFAYA11",
+          "x_local": 460733.178,
+          "y_local": 625597.695,
+          "X_lambert": 460445.85,
+          "Y_lambert": 625560.39,
+          "residual_cm": 6.226877999520492
+        },
+        {
+          "name": "P22",
+          "x_local": 459507.3,
+          "y_local": 625119.25,
+          "X_lambert": 459217.25,
+          "Y_lambert": 625088.44,
+          "residual_cm": 6.042164947775057
+        },
+        {
+          "name": "TARFAYA13",
+          "x_local": 460162.887,
+          "y_local": 625504.883,
+          "X_lambert": 459875.08,
+          "Y_lambert": 625470.59,
+          "residual_cm": 7.997287601077745
+        },
+        {
+          "name": "TARFAYA2",
+          "x_local": 459653.7,
+          "y_local": 625459.91,
+          "X_lambert": 459365.53,
+          "Y_lambert": 625428.39,
+          "residual_cm": 2.352689008384208
+        },
+        {
+          "name": "P24",
+          "x_local": 460002.006,
+          "y_local": 625003.256,
+          "X_lambert": 459711.38,
+          "Y_lambert": 624969.84,
+          "residual_cm": 4.118006864646773
+        },
+        {
+          "name": "P21",
+          "x_local": 459008.87,
+          "y_local": 625218.66,
+          "X_lambert": 458719.32,
+          "Y_lambert": 625190.65,
+          "residual_cm": 3.318668790846143
+        },
+        {
+          "name": "P25",
+          "x_local": 459802.78,
+          "y_local": 625215.55,
+          "X_lambert": 459513.3,
+          "Y_lambert": 625183.19,
+          "residual_cm": 2.51560533445979
+        }
+      ]
+    }
+  ]
+}
